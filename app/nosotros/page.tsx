@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: "Sobre Nosotros",
-  description: "Conoce a Eric Bojado y la misión de Concienc-IA.",
+  description: "Conocenos y la misión de Concienc-IA.",
 };
 
 export default function NosotrosPage() {
@@ -24,7 +24,7 @@ export default function NosotrosPage() {
         <div>
           <h2 className="text-3xl font-bold text-gray-900">Detrás de Concienc-IA</h2>
           <p className="mt-6 text-lg text-gray-600 leading-8">
-            Soy <strong>Eric Bojado</strong>, estudiante de la carrera técnica de <strong>Analista Programador</strong> en el <strong>Bachillerato 16 de la Universidad de Colima</strong>. 
+            Soy <strong>Eric Bojado</strong>, estudiante del Instituto Tecnológico de  <strong>Colima</strong>. 
           </p>
           <p className="mt-4 text-lg text-gray-600 leading-8">
             Mi pasión por la tecnología nació al ver su potencial para resolver problemas reales. Sin embargo, identifiqué una problemática: la falta de educación sobre el uso ético y responsable de estas herramientas en nuestra comunidad.
